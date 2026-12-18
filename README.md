@@ -10,7 +10,7 @@ Audio Mixer and Discrete Amplifier
 ## ROADMAP
 - PHASE 0: Scope
   - review project scope for realism
-  - define literary resources
+  - ~~define literary resources~~
 - PHASE 1: Research and Calculations
   - benchmark JDSLABS Atom Amp for baseline specs
   - choose amp and mixer specs and targets
@@ -39,3 +39,15 @@ Audio Mixer and Discrete Amplifier
   - perfect user control systems and components (repease phases 4 and 5 if needed)
   - design 3D printed housing
   - process 3D printed housing for looks (i.e. sand, paint, etc)
+
+## Literary Resources
+- Audio Power Amplifier Design (6th ed.) by Douglas Self
+- Small Signal Audio Design (4th ed.) by Douglas Self
+- Intuitive Analog Circuit Design (2nd ed.) by Marc Thompson
+- Linear Circuit Design Handbook by Hank Zumbahlen
+- Op Amp Applications Handbook by Walt Jung
+- The Circuit Designer's Companion by Peter Wilson and Tim Williams
+- EMC for Product Designers (5th ed.) by Tim Williams
+- Self on Audio (3rd ed.) by Douglas Self
+- High Performance Audio Power Amplifiers by Ben Duncan
+- Valve and Transistor Audio Amplifiers by John Linsley Hood
